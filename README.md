@@ -47,6 +47,7 @@
 - **[Eightfold AI](https://eightfold.ai/)** — Talent intelligence platform with AI agents that source, screen, and interview candidates at scale for enterprise recruiting teams. `Paid (enterprise/custom pricing)`
 - **[Gem](https://gem.com/pricing)** — AI-first recruiting CRM and ATS that sources candidates, flags fraudulent applications, and rediscovers past applicants for talent teams. `Paid (enterprise/custom pricing)`
 - **[Greenhouse](https://www.greenhouse.com/pricing)** — Structured hiring platform with AI-powered candidate matching, fraud detection, and reporting for growing and enterprise talent teams. `Paid (enterprise/custom pricing)`
+- **[Graviola](https://graviola.dev/product)** — Hosted MCP and REST API for recruiting teams to search people, find available contact data, and run authorized email outreach. `Freemium`
 - **[hireEZ](https://hireez.com/pricing/)** — Agentic AI sourcing platform layered on an existing ATS for candidate search, outreach, and recruiting analytics. `Paid`
 - **[Manatal](https://www.manatal.com/pricing)** — AI-powered ATS with automated video interviewing and candidate scoring built for recruiting agencies and mid-sized companies. `Paid`
 - **[Paradox](https://www.paradox.ai/)** — Conversational AI assistant (Olivia) that screens applicants, schedules interviews, and handles onboarding for high-volume employers. `Paid (enterprise/custom pricing)`
